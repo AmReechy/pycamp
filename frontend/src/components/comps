@@ -1,0 +1,1 @@
+vim -p TerminalHero.vue NavBar.vue FooterBar.vue WhatsAppFloat.vue ../router/index.js ../services/api.js

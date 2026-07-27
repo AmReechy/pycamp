@@ -1,0 +1,1 @@
+vim -p views.py models.py serializers.py admin.py urls.py

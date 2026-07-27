@@ -1,0 +1,1 @@
+vim -p HomeView.vue CurriculumView.vue RegisterView.vue ResourcesView.vue
