@@ -9,10 +9,11 @@ const year = new Date().getFullYear()
     <div class="max-w-6xl mx-auto px-5 sm:px-8 py-12 grid gap-10 md:grid-cols-3">
       <div>
         <div class="flex items-center gap-2 mb-3">
-          <span class="font-mono text-teal">&gt;&gt;&gt;</span>
+          <!--<span class="font-mono text-teal">&gt;&gt;&gt;</span>
           <span class="font-display font-semibold text-lg text-mist">
             Py<span class="text-amber">Camp</span>
-          </span>
+          </span>-->
+          <img src="/logo.png" alt="Company Logo" class="inline-block w-[120px] h-auto" />
         </div>
         <p class="text-sm text-muted leading-relaxed max-w-xs">
           A 6-week online Python holiday coaching program for Nigerian secondary

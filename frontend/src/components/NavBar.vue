@@ -19,10 +19,11 @@ function closeMenu() {
   <header class="sticky top-0 z-40 border-b border-white/5 bg-ink/80 backdrop-blur-md">
     <nav class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
       <RouterLink to="/" class="flex items-center gap-2 shrink-0" @click="closeMenu">
-        <span class="font-mono text-teal text-lg">&gt;&gt;&gt;</span>
+        <!--<span class="font-mono text-teal text-lg">&gt;&gt;&gt;</span>
         <span class="font-display font-semibold text-lg text-mist tracking-tight">
-          Py<span class="text-amber">Camp</span>
-        </span>
+        Py<span class="text-amber">Camp</span>
+        </span>-->
+        <img src="/logo.png" alt="Company Logo" class="inline-block w-[120px] h-auto" />
       </RouterLink>
 
       <div class="hidden md:flex items-center gap-8">

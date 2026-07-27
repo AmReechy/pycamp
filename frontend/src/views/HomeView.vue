@@ -4,12 +4,13 @@ import TerminalHero from '../components/TerminalHero.vue'
 
 // Everything below is placeholder copy - replace with your real program
 // details before you launch.
+const fee = '₦30,000' 
 const quickInfo = [
   { label: 'Dates', value: 'Mon, Aug 3 – Fri, Sep 11, 2026', icon: 'calendar' },
   { label: 'Class time', value: 'Mon / Wed / Fri, 4:00–5:30 PM (WAT)', icon: 'clock' },
   { label: 'Mode', value: '100% online via Google Meet', icon: 'laptop' },
-  { label: 'Fee', value: '₦30,000 for the full 6 weeks', icon: 'coin' },
-] 
+  { label: 'Fee', value: fee + ' ' + 'for the full 6 weeks', icon: 'coin' },
+]
 
 const highlights = [
   'Core Python programming, from variables to object-oriented code',
@@ -19,12 +20,11 @@ const highlights = [
 ]
 
 const requirements = [
-  'A laptop or desktop computer (phones/tablets can be used, but not ideal for coding)',
+  'A laptop or desktop computer (phones/tablets are not ideal for coding)',
   'A stable internet connection for live Google Meet classes',
-  'Understanding of basic maths (proficiency in maths helps a lot in mastering programming)',
-  'Registration open to all secondary school students (regardless of age or class)', 
-  'Curiosity and interest in programming. No prior coding experience needed',
-  '8 hours per week for class and as many hours as possible for practice',
+  'Python 3 installed, or a willingness to have it set up on day one',
+  'Ages 10–18 (primary 5 – SS3), no prior coding experience needed',
+  'A quiet space and about 4–5 hours a week for class + practice',
 ]
 
 const audience = [
@@ -175,7 +175,7 @@ const audience = [
         <div class="absolute -top-16 -right-16 w-72 h-72 bg-amber/10 rounded-full blur-3xl"></div>
         <p class="font-mono text-sm text-teal mb-3">&gt;&gt;&gt; seats_remaining = "limited"</p>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-mist mb-4">
-          ₦25,000 <span class="text-muted text-xl font-body font-normal">for the full 6 weeks</span>
+          {{fee}} <span class="text-muted text-xl font-body font-normal">for the full 6 weeks</span>
         </h2>
         <p class="text-muted max-w-xl mx-auto mb-8">
           Placeholder fee - update with your real pricing, discounts for
