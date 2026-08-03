@@ -85,8 +85,8 @@ function validate() {
   clearErrors()
   if (!form.first_name.trim()) errors.first_name = 'First name is required.'
   if (!form.last_name.trim()) errors.last_name = 'Last name is required.'
-  if (!form.age || Number(form.age) < 8 || Number(form.age) > 22) {
-    errors.age = 'Enter an age between 8 and 22.'
+  if (!form.age || Number(form.age) < 10 || Number(form.age) > 18) {
+    errors.age = 'Enter an age between 10 and 18.'
   }
   if (!form.gender) errors.gender = 'Please select a gender.'
   if (!form.preferred_session) errors.preferred_session = 'Please select your preferred session.'
@@ -280,7 +280,7 @@ function resetForm() {
           <option value="" disabled>Select state of origin</option>
           <option v-for="opt in stateOptions" :key="opt.value" :value="opt.value">{{ opt.label }}</option>
         </select>
-        <p v-if="errors.preferred_session" class="mt-1.5 text-sm text-coral">{{ errors.preferred_session }}</p>
+        <p v-if="errors.state_of_origin" class="mt-1.5 text-sm text-coral">{{ errors.state_of_origin }}</p>
       </div>
 
       <div>

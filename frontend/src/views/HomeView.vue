@@ -4,7 +4,7 @@ import TerminalHero from '../components/TerminalHero.vue'
 
 // Everything below is placeholder copy - replace with your real program
 // details before you launch.
-const fee = '₦40,000' 
+const fee = '₦25,000' 
 const quickInfo = [ 
   { label: 'Dates', value: 'Mon, Aug 10 – Fri, Sep 11, 2026', icon: 'calendar' },
   { label: 'Class time', value: 'Mon / Tue/ Thu / Fri, 9AM - 12NOON OR 2PM - 5PM  (WAT)', icon: 'clock' },
@@ -54,7 +54,7 @@ const audience = [
               <span class="text-gradient">your first real Python skills.</span>
             </h1>
             <p class="mt-6 text-base sm:text-lg text-muted max-w-lg">
-              A 5-week live online Python Programming Training program for Nigerian secondary school students. A great opportunity for students to spend their summer holiday productively by acquiring a valuable coding skill. 
+              A 5-week live online Python Programming Training for Nigerian secondary school students. A great opportunity for students to spend their summer holiday productively by acquiring a valuable coding skill. 
             </p>
 
             <div class="mt-8 flex flex-wrap gap-3 text-base">
