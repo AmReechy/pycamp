@@ -1,7 +1,7 @@
 <script setup>
-const number = import.meta.env.VITE_WHATSAPP_NUMBER || '2349026696722'
+const number = import.meta.env.VITE_WHATSAPP_NUMBER || '2348140968190'
 const message = encodeURIComponent(
-  "Hi! I'd like to know more about the PyCamp Python holiday coaching."
+  "Hi! I'd like to know more about the summer holiday Python Programming Training program."
 )
 const link = `https://wa.me/${number}?text=${message}`
 </script>

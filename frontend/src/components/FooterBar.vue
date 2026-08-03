@@ -35,19 +35,19 @@ const year = new Date().getFullYear()
         <h3 class="text-sm font-semibold text-mist uppercase tracking-wide mb-3">Get in touch</h3>
         <ul class="space-y-2 text-sm text-muted">
           <li>
-            <a href="https://wa.me/2349026696722" target="_blank" rel="noopener" class="hover:text-teal">
-              WhatsApp: +234 902 669 6722
+            <a href="https://wa.me/2348140968190" target="_blank" rel="noopener" class="hover:text-teal">
+              WhatsApp: +234 8140968190
             </a>
           </li>
           <li>
-            <a href="mailto:hello@pycamp.example" class="hover:text-teal">tutorpython</a>
+            <a href="mailto:tutorpython0001@gmail.com" class="hover:text-teal">tutorpython0001@gmail.com</a>
           </li>
         </ul>
       </div>
     </div>
 
     <div class="border-t border-white/5 py-5 text-center text-xs text-muted">
-      &copy; {{ year }} PyCamp. Placeholder content &mdash; replace with your own details.
+      &copy; {{ year }} TeachMePython. All rights reserved.
     </div>
   </footer>
 </template>

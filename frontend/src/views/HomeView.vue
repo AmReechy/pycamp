@@ -5,32 +5,33 @@ import TerminalHero from '../components/TerminalHero.vue'
 // Everything below is placeholder copy - replace with your real program
 // details before you launch.
 const fee = '₦30,000' 
-const quickInfo = [
+const quickInfo = [ 
   { label: 'Dates', value: 'Mon, Aug 10 – Fri, Sep 11, 2026', icon: 'calendar' },
-  { label: 'Class time', value: 'Mon / Tue/ Thu / Fri, 9am - 12noon OR 2pm - 5pm  (WAT)', icon: 'clock' },
+  { label: 'Class time', value: 'Mon / Tue/ Thu / Fri, 9AM - 12NOON OR 2PM - 5PM  (WAT)', icon: 'clock' },
   { label: 'Mode', value: '100% online via Google Meet', icon: 'laptop' },
   { label: 'Fee', value: fee + ' ' + 'for the full 5 weeks', icon: 'coin' },
 ]
 
 const highlights = [
   'Core Python programming, from variables to object-oriented code',
+  'Practical projects to understand the diverse applications of python'
   'Building desktop apps with Tkinter and games with Pygame',
-  'A first taste of data with Pandas, and web apps with Flask',
-  'Git, GitHub, HTML, CSS, SQL  & JavaScript basics',
+  'A first taste of data analysis with Pandas, and web apps with Flask',
+  'Introduction to other essential coding technologies along the way: Git, GitHub, HTML, CSS, SQL  & JavaScript',
 ]
 
 const requirements = [
   'A laptop or desktop computer (phones/tablets are not ideal for coding)',
   'A stable internet connection for live Google Meet classes',
-  'Python 3 installed, or a willingness to have it set up on day one',
-  'Ages 10 and above (JS1 – SS3), no prior coding experience needed',
-  'Curiosity and understanding of basic maths concepts',
-  'A quiet space and about 4–5 hours a week for class + practice',
+  'Python 3 software installed, or a willingness to have it set up on day one',
+  'Ages 10 and above (JS1 – SS3 students), no prior coding experience needed',
+  'Curiosity and proficiency in basic maths will help a lot',
+  'A quiet space and about 15-20 hours a week for class + practice',
 ]
 
 const audience = [
-  { title: 'Curious beginners', text: "Never written a line of code? Don't worry! We start from scratch." },
-  { title: 'Young builders', text: 'Already trying to code but want to learn it properly and build real projects ? This program is perfect for you.' },
+  { title: 'Curious beginners', text: "Never written a line of code ? Don't worry! We start from scratch." },
+  { title: 'Young builders', text: 'Already trying to code but want to learn programming properly and build real projects ? This program is perfect for you.' },
   //{ title: 'Parents & guardians', text: 'Looking for a safe, productive way for your child to spend the holiday.' },
 ]
 </script>
@@ -53,12 +54,16 @@ const audience = [
               <span class="text-gradient">your first real Python skills.</span>
             </h1>
             <p class="mt-6 text-base sm:text-lg text-muted max-w-lg">
-              A 5-week live online Python Programming Training program for Nigerian secondary school students, that will help them spend their summer holiday productively by learning a valuable coding skill. 
+              A 5-week live online Python Programming Training program for Nigerian secondary school students. This is a great way for students to spend their summer holiday productively by acquiring a valuable coding skill. 
             </p>
 
             <div class="mt-8 flex flex-wrap gap-3 text-base">
-              <span class="px-4 py-2 rounded-full bg-surface border border-white/10  text-mist">🗓️ 5 weeks</span>
-              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">🎟️ Limited slots</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10  text-mist">🗓️ Starts August 10</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10  text-mist">📅 5 weeks</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">💰 {{fee}}</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">🛠️ Practical Projects</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">👦 Age 10+</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">⏰ Morning or Afternoon Session</span>
               <span class="px-4 py-2 rounded-full bg-surface border border-white/10  text-mist">🌱 Beginner friendly</span>
             </div>
 

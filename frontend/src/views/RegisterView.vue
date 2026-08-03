@@ -13,12 +13,60 @@ const classOptions = [
   { value: 'OTHER', label: 'Other' },
 ]
 
+const sessionOptions = [
+  {value: 'MORNING', label:'Morning, 9AM - 12NOON' }
+  {value: 'AFTERNOON', label: 'Afternoon, 2PM - 5PM'}
+]
+
+const stateOptions = [
+  { value: "ABIA", label: "Abia" },
+  { value: "ADAMAWA", label: "Adamawa" },
+  { value: "AKWA_IBOM", label: "Akwa Ibom" },
+  { value: "ANAMBRA", label: "Anambra" },
+  { value: "BAUCHI", label: "Bauchi" },
+  { value: "BAYELSA", label: "Bayelsa" },
+  { value: "BENUE", label: "Benue" },
+  { value: "BORNO", label: "Borno" },
+  { value: "CROSS_RIVER", label: "Cross River" },
+  { value: "DELTA", label: "Delta" },
+  { value: "EBONYI", label: "Ebonyi" },
+  { value: "EDO", label: "Edo" },
+  { value: "EKITI", label: "Ekiti" },
+  { value: "ENUGU", label: "Enugu" },
+  { value: "FCT", label: "Federal Capital Territory (FCT)" },
+  { value: "GOMBE", label: "Gombe" },
+  { value: "IMO", label: "Imo" },
+  { value: "JIGAWA", label: "Jigawa" },
+  { value: "KADUNA", label: "Kaduna" },
+  { value: "KANO", label: "Kano" },
+  { value: "KATSINA", label: "Katsina" },
+  { value: "KEBBI", label: "Kebbi" },
+  { value: "KOGI", label: "Kogi" },
+  { value: "KWARA", label: "Kwara" },
+  { value: "LAGOS", label: "Lagos" },
+  { value: "NASARAWA", label: "Nasarawa" },
+  { value: "NIGER", label: "Niger" },
+  { value: "OGUN", label: "Ogun" },
+  { value: "ONDO", label: "Ondo" },
+  { value: "OSUN", label: "Osun" },
+  { value: "OYO", label: "Oyo" },
+  { value: "PLATEAU", label: "Plateau" },
+  { value: "RIVERS", label: "Rivers" },
+  { value: "SOKOTO", label: "Sokoto" },
+  { value: "TARABA", label: "Taraba" },
+  { value: "YOBE", label: "Yobe" },
+  { value: "ZAMFARA", label: "Zamfara" },
+  { value: "NOT_A_NIGERIAN", label: "NOT A NIGERIAN" },
+]
+
 const form = reactive({
   first_name: '',
   last_name: '',
   age: '',
   gender: '',
   current_class: '',
+  preferred_session: '',
+  state_of_origin: '',
   parent_phone_number: '',
   student_email: '',
 })
@@ -41,7 +89,9 @@ function validate() {
     errors.age = 'Enter an age between 8 and 22.'
   }
   if (!form.gender) errors.gender = 'Please select a gender.'
-  if (!form.current_class) errors.current_class = 'Please select the current class.'
+  if (!form.preferred_session) errors.preferred_session = 'Please select your preferred session.'
+  if (!form.state_of_origin) errors.state_of_origin = 'Please select your state of origin.'
+  if (!form.current_class) errors.current_class = 'Please select your current class.'
   if (!/^\+?[0-9]{10,14}$/.test(form.parent_phone_number.trim())) {
     errors.parent_phone_number = 'Enter a valid phone number, e.g. 08012345678.'
   }
@@ -85,6 +135,8 @@ function resetForm() {
     age: '',
     gender: '',
     current_class: '',
+    preferred_session: '',
+    state_of_origin: '',
     parent_phone_number: '',
     student_email: '',
   })
@@ -98,8 +150,8 @@ function resetForm() {
     <p class="font-mono text-sm text-amber mb-3">&gt;&gt;&gt; register(student)</p>
     <h1 class="font-display text-3xl sm:text-4xl font-bold text-mist mb-3">Reserve a spot</h1>
     <p class="text-muted mb-10 max-w-lg">
-      Fill this in and we'll reach out to the parent/guardian phone number with
-      payment details and the class link before the first session.
+      Kindly fill the form below and we'll reach out to the parent/guardian phone number with
+      payment details and the class link before the first session. Ensure you provide correct information.
     </p>
 
     <!-- SUCCESS STATE -->
@@ -117,7 +169,7 @@ function resetForm() {
       </p>
       <div class="flex flex-wrap justify-center gap-3">
         <a
-          href="https://wa.me/2349026696722"
+          href="https://wa.me/2348140968190"
           target="_blank"
           rel="noopener"
           class="rounded-full bg-teal text-ink font-semibold px-6 py-3 hover:bg-amber transition-colors"
@@ -169,9 +221,9 @@ function resetForm() {
             id="age"
             v-model="form.age"
             type="number"
-            min="8"
-            max="22"
-            placeholder="14"
+            min="10"
+            max="18"
+            placeholder="12"
             class="w-full rounded-lg bg-surface border border-white/10 px-4 py-3 text-mist placeholder:text-muted/60 focus:outline-none focus:ring-2 focus:ring-teal"
           />
           <p v-if="errors.age" class="mt-1.5 text-sm text-coral">{{ errors.age }}</p>
@@ -203,6 +255,32 @@ function resetForm() {
           <option v-for="opt in classOptions" :key="opt.value" :value="opt.value">{{ opt.label }}</option>
         </select>
         <p v-if="errors.current_class" class="mt-1.5 text-sm text-coral">{{ errors.current_class }}</p>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-mist mb-2" for="current_class">Preferred Session</label>
+        <select
+          id="preferred_session"
+          v-model="form.preferred_session"
+          class="w-full rounded-lg bg-surface border border-white/10 px-4 py-3 text-mist focus:outline-none focus:ring-2 focus:ring-teal"
+        >
+          <option value="" disabled>Select preferred session</option>
+          <option v-for="opt in sessionOptions" :key="opt.value" :value="opt.value">{{ opt.label }}</option>
+        </select>
+        <p v-if="errors.preferred_session" class="mt-1.5 text-sm text-coral">{{ errors.preferred_session }}</p>
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium text-mist mb-2" for="current_class">State of Origin</label>
+        <select
+          id="state_of_origin"
+          v-model="form.state_of_origin"
+          class="w-full rounded-lg bg-surface border border-white/10 px-4 py-3 text-mist focus:outline-none focus:ring-2 focus:ring-teal"
+        >
+          <option value="" disabled>Select state of origin</option>
+          <option v-for="opt in stateOptions" :key="opt.value" :value="opt.value">{{ opt.label }}</option>
+        </select>
+        <p v-if="errors.preferred_session" class="mt-1.5 text-sm text-coral">{{ errors.preferred_session }}</p>
       </div>
 
       <div>

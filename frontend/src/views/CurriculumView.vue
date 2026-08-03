@@ -7,7 +7,7 @@ const modules = [
     blurb: 'Setting up your tools and writing your very first lines of Python.',
     topics: [
       'What is programming, and why Python?',
-      'Installing Python & VS Code',
+      'Installing Python, Jupyter Notebook & VS Code',
       'The terminal / command line basics',
       'Intro to Git & GitHub - your first repository',
       'Writing and running your first script',
@@ -94,7 +94,7 @@ const modules = [
       'Mini project: a small arcade game (e.g. catch-the-falling-object)',
     ],
   },
-  /*{
+  {
     title: 'Intro to Data with Pandas',
     blurb: 'A first taste of data analysis - a huge real-world use of Python.',
     topics: [
@@ -105,7 +105,7 @@ const modules = [
       'Simple charts with matplotlib',
       'Mini project: analyzing a small real dataset (e.g. school scores)',
     ],
-  },*/
+  },
   {
     title: 'Web Foundations: HTML, CSS & JavaScript',
     blurb: 'The languages that power every website, in preparation for Flask.',
@@ -158,16 +158,16 @@ function toggle(idx) {
     <p class="font-mono text-sm text-amber mb-3"># curriculum.py</p>
     <h1 class="font-display text-3xl sm:text-4xl font-bold text-mist mb-4">The full curriculum</h1>
     <p class="text-muted max-w-2xl mb-4">
-      Eleven modules, taught in order over 5 weeks - roughly two modules a
+      Twelve modules, taught in order over 5 weeks - roughly two and a half modules a
       week, with time for practice and Q&amp;A. Along the way, students are
       introduced to <span class="text-mist">Tkinter</span>, <span class="text-mist">Pygame</span>,
       <span class="text-mist">Pandas</span> and <span class="text-mist">Flask</span>, plus
       <span class="text-mist">Git</span>, <span class="text-mist">HTML</span>,
       <span class="text-mist">CSS</span>, <span class="text-mist">Databse (SQL)</span> and <span class="text-mist">JavaScript</span>.
     </p>
-    <p class="text-xs text-muted mb-10">
+    <!-- <p class="text-xs text-muted mb-10">
       Placeholder pacing - adjust module-to-week mapping to fit your actual schedule.
-    </p>
+    </p> -->
 
     <div class="space-y-4">
       <div

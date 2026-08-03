@@ -118,7 +118,7 @@ onBeforeUnmount(() => {
     </div>
 
     <!-- Code-spark signature animation -->
-    <div class="flex justify-center lg:justify-start">
+    <!-- <div class="flex justify-center lg:justify-start">
       <svg viewBox="0 0 200 200" class="w-44 h-44 sm:w-56 sm:h-56 animate-floaty" aria-hidden="true">
         <defs>
           <linearGradient id="sparkGradA" x1="0" y1="0" x2="1" y2="1">
@@ -157,7 +157,7 @@ onBeforeUnmount(() => {
           :class="{ 'is-visible': isDrawing }"
         />
       </svg>
-    </div>
+    </div>-->
   </div>
 </template>
 
