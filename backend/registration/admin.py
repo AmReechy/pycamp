@@ -11,6 +11,7 @@ class RegistrationAdmin(admin.ModelAdmin):
         "age",
         "gender",
         "current_class",
+        "preferred_session",
         "parent_phone_number",
         "status",
         "created_at",

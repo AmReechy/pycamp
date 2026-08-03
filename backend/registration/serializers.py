@@ -13,6 +13,8 @@ class RegistrationSerializer(serializers.ModelSerializer):
             "age",
             "gender",
             "current_class",
+            "preferred_session",
+            "state_of_origin",
             "parent_phone_number",
             "student_email",
             "status",
@@ -21,8 +23,8 @@ class RegistrationSerializer(serializers.ModelSerializer):
         read_only_fields = ["id", "status", "created_at"]
 
     def validate_age(self, value):
-        if value < 8 or value > 22:
-            raise serializers.ValidationError("Age must be between 8 and 22 for this coaching program.")
+        if value < 10 or value > 18:
+            raise serializers.ValidationError("Age must be between 10 and 18 for this python training program.")
         return value
 
     def validate_first_name(self, value):

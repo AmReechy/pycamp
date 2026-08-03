@@ -14,8 +14,8 @@ const classOptions = [
 ]
 
 const sessionOptions = [
-  {value: 'MORNING', label:'Morning, 9AM - 12NOON' }
-  {value: 'AFTERNOON', label: 'Afternoon, 2PM - 5PM'}
+  {value: 'MORNING', label:'Morning Session, 9AM - 12NOON' },
+  {value: 'AFTERNOON', label: 'Afternoon Session, 2PM - 5PM'}
 ]
 
 const stateOptions = [

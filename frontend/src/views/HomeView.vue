@@ -4,7 +4,7 @@ import TerminalHero from '../components/TerminalHero.vue'
 
 // Everything below is placeholder copy - replace with your real program
 // details before you launch.
-const fee = '₦30,000' 
+const fee = '₦40,000' 
 const quickInfo = [ 
   { label: 'Dates', value: 'Mon, Aug 10 – Fri, Sep 11, 2026', icon: 'calendar' },
   { label: 'Class time', value: 'Mon / Tue/ Thu / Fri, 9AM - 12NOON OR 2PM - 5PM  (WAT)', icon: 'clock' },
@@ -14,7 +14,7 @@ const quickInfo = [
 
 const highlights = [
   'Core Python programming, from variables to object-oriented code',
-  'Practical projects to understand the diverse applications of python'
+  'Practical projects to understand the diverse applications of python',
   'Building desktop apps with Tkinter and games with Pygame',
   'A first taste of data analysis with Pandas, and web apps with Flask',
   'Introduction to other essential coding technologies along the way: Git, GitHub, HTML, CSS, SQL  & JavaScript',
