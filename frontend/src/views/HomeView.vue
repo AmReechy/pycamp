@@ -54,7 +54,7 @@ const audience = [
               <span class="text-gradient">your first real Python skills.</span>
             </h1>
             <p class="mt-6 text-base sm:text-lg text-muted max-w-lg">
-              A 5-week live online Python Programming Training program for Nigerian secondary school students. This is a great way for students to spend their summer holiday productively by acquiring a valuable coding skill. 
+              A 5-week live online Python Programming Training program for Nigerian secondary school students. A great opportunity for students to spend their summer holiday productively by acquiring a valuable coding skill. 
             </p>
 
             <div class="mt-8 flex flex-wrap gap-3 text-base">
@@ -63,8 +63,8 @@ const audience = [
               <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">💰 {{fee}}</span>
               <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">🛠️ Practical Projects</span>
               <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">👦 Age 10+</span>
-              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">⏰ Morning or Afternoon Session</span>
               <span class="px-4 py-2 rounded-full bg-surface border border-white/10  text-mist">🌱 Beginner friendly</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">⏰ Morning or Afternoon Session</span>
             </div>
 
             <div class="mt-9 flex flex-wrap gap-4">
