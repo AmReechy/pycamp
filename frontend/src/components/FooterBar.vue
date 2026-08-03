@@ -16,7 +16,7 @@ const year = new Date().getFullYear()
           <img src="/logo.png" alt="Company Logo" class="inline-block w-[120px] h-auto" />
         </div>
         <p class="text-sm text-muted leading-relaxed max-w-xs">
-          A 6-week online Python holiday coaching program for Nigerian secondary
+          A 5-week online Python Programming Training program for Nigerian secondary
           school students &mdash; from first line of code to real projects.
         </p>
       </div>
@@ -40,7 +40,7 @@ const year = new Date().getFullYear()
             </a>
           </li>
           <li>
-            <a href="mailto:hello@pycamp.example" class="hover:text-teal">hello@pycamp.example</a>
+            <a href="mailto:hello@pycamp.example" class="hover:text-teal">tutorpython</a>
           </li>
         </ul>
       </div>

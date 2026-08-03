@@ -6,31 +6,32 @@ import TerminalHero from '../components/TerminalHero.vue'
 // details before you launch.
 const fee = '₦30,000' 
 const quickInfo = [
-  { label: 'Dates', value: 'Mon, Aug 3 – Fri, Sep 11, 2026', icon: 'calendar' },
-  { label: 'Class time', value: 'Mon / Wed / Fri, 4:00–5:30 PM (WAT)', icon: 'clock' },
+  { label: 'Dates', value: 'Mon, Aug 10 – Fri, Sep 11, 2026', icon: 'calendar' },
+  { label: 'Class time', value: 'Mon / Tue/ Thu / Fri, 9am - 12noon OR 2pm - 5pm  (WAT)', icon: 'clock' },
   { label: 'Mode', value: '100% online via Google Meet', icon: 'laptop' },
-  { label: 'Fee', value: fee + ' ' + 'for the full 6 weeks', icon: 'coin' },
+  { label: 'Fee', value: fee + ' ' + 'for the full 5 weeks', icon: 'coin' },
 ]
 
 const highlights = [
   'Core Python programming, from variables to object-oriented code',
   'Building desktop apps with Tkinter and games with Pygame',
   'A first taste of data with Pandas, and web apps with Flask',
-  'Git, GitHub, HTML, CSS & JavaScript basics',
+  'Git, GitHub, HTML, CSS, SQL  & JavaScript basics',
 ]
 
 const requirements = [
   'A laptop or desktop computer (phones/tablets are not ideal for coding)',
   'A stable internet connection for live Google Meet classes',
   'Python 3 installed, or a willingness to have it set up on day one',
-  'Ages 10–18 (primary 5 – SS3), no prior coding experience needed',
+  'Ages 10 and above (JS1 – SS3), no prior coding experience needed',
+  'Curiosity and understanding of basic maths concepts',
   'A quiet space and about 4–5 hours a week for class + practice',
 ]
 
 const audience = [
-  { title: 'Curious beginners', text: "Never written a line of code? Perfect - we start from zero." },
-  { title: 'Young builders', text: 'Already dabbling in code and want structure, feedback and real projects.' },
-  { title: 'Parents & guardians', text: 'Looking for a safe, productive way for your child to spend the holiday.' },
+  { title: 'Curious beginners', text: "Never written a line of code? Don't worry! We start from scratch." },
+  { title: 'Young builders', text: 'Already trying to code but want to learn it properly and build real projects ? This program is perfect for you.' },
+  //{ title: 'Parents & guardians', text: 'Looking for a safe, productive way for your child to spend the holiday.' },
 ]
 </script>
 
@@ -52,15 +53,13 @@ const audience = [
               <span class="text-gradient">your first real Python skills.</span>
             </h1>
             <p class="mt-6 text-base sm:text-lg text-muted max-w-lg">
-              A 6-week live online coaching program for Nigerian secondary school
-              students. Small class, real projects, and a certificate at the end -
-              placeholder copy, tweak freely.
+              A 5-week live online Python Programming Training program for Nigerian secondary school students, that will help them spend their summer holiday productively by learning a valuable coding skill. 
             </p>
 
-            <div class="mt-8 flex flex-wrap gap-3">
-              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-sm text-mist">🗓️ 6 weeks</span>
-              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-sm text-mist">🎟️ Limited slots</span>
-              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-sm text-mist">🌱 Beginner friendly</span>
+            <div class="mt-8 flex flex-wrap gap-3 text-base">
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10  text-mist">🗓️ 5 weeks</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10 text-mist">🎟️ Limited slots</span>
+              <span class="px-4 py-2 rounded-full bg-surface border border-white/10  text-mist">🌱 Beginner friendly</span>
             </div>
 
             <div class="mt-9 flex flex-wrap gap-4">
@@ -104,11 +103,12 @@ const audience = [
         <div>
           <p class="font-mono text-sm text-amber mb-3"># what-you-will-build</p>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-mist mb-5">
-            More than theory - real, working projects.
+            The classes will go beyond theory and help you build real practical projects.
           </h2>
           <p class="text-muted leading-relaxed mb-6 max-w-lg">
             Every module ends with something students can actually run and show
             off: a game, a small app, or a script that does something useful.
+            You will be able to see how the code you write controls the behaviour of an actual program.
             The full breakdown, week by week, lives on the curriculum page.
           </p>
           <RouterLink to="/curriculum" class="inline-flex items-center gap-2 text-teal font-semibold hover:text-amber transition-colors">
@@ -152,7 +152,7 @@ const audience = [
           <p class="font-mono text-sm text-amber mb-3"># requirements.txt</p>
           <h2 class="font-display text-3xl sm:text-4xl font-bold text-mist mb-5">What you'll need</h2>
           <p class="text-muted leading-relaxed max-w-md">
-            Nothing fancy - just a computer, a connection, and curiosity. We'll
+            Nothing fancy - just a computer, an internet connection, and curiosity to learn. We'll
             help with the Python setup on day one of class.
           </p>
         </div>
@@ -175,12 +175,12 @@ const audience = [
         <div class="absolute -top-16 -right-16 w-72 h-72 bg-amber/10 rounded-full blur-3xl"></div>
         <p class="font-mono text-sm text-teal mb-3">&gt;&gt;&gt; seats_remaining = "limited"</p>
         <h2 class="font-display text-3xl sm:text-4xl font-bold text-mist mb-4">
-          {{fee}} <span class="text-muted text-xl font-body font-normal">for the full 6 weeks</span>
+          {{fee}} <span class="text-muted text-xl font-body font-normal">for the full 5 weeks</span>
         </h2>
-        <p class="text-muted max-w-xl mx-auto mb-8">
+        <!--<p class="text-muted max-w-xl mx-auto mb-8">
           Placeholder fee - update with your real pricing, discounts for
           siblings, or an installment option if you offer one.
-        </p>
+        </p>-->
         <RouterLink
           to="/register"
           class="inline-block rounded-full bg-coral text-ink font-semibold px-8 py-4 hover:bg-amber transition-colors shadow-lg shadow-coral/20"
