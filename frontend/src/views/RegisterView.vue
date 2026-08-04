@@ -3,7 +3,6 @@ import { reactive, ref } from 'vue'
 import api from '../services/api'
 
 const classOptions = [
-  { value: 'PRIMARY', label: 'Primary School' },
   { value: 'JSS1', label: 'JSS 1' },
   { value: 'JSS2', label: 'JSS 2' },
   { value: 'JSS3', label: 'JSS 3' },
@@ -258,7 +257,7 @@ function resetForm() {
       </div>
 
       <div>
-        <label class="block text-sm font-medium text-mist mb-2" for="current_class">Preferred Session</label>
+        <label class="block text-sm font-medium text-mist mb-2" for="current_class">Preferred Training Session</label>
         <select
           id="preferred_session"
           v-model="form.preferred_session"

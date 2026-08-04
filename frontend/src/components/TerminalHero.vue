@@ -105,7 +105,7 @@ onBeforeUnmount(() => {
         <span class="w-3 h-3 rounded-full bg-teal/80"></span>
         <span class="ml-3 text-xs text-muted font-mono">hero.py</span>
       </div>
-      <div class="p-5 sm:p-6 font-mono text-sm sm:text-[15px] leading-7 min-h-[220px]">
+      <div class="p-5 sm:p-6 font-mono text-sm sm:text-[15px] leading-7 min-h-[270px]">
         <div v-for="(line, idx) in displayedLines" :key="idx" class="whitespace-pre text-mist">
           <span class="text-muted select-none">{{ String(idx + 1).padStart(2, '0') }}</span>
           <span class="ml-3" v-html="highlight(line) || '&nbsp;'"></span>
