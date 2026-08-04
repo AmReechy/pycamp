@@ -55,7 +55,7 @@ const stateOptions = [
   { value: "TARABA", label: "Taraba" },
   { value: "YOBE", label: "Yobe" },
   { value: "ZAMFARA", label: "Zamfara" },
-  { value: "NOT_A_NIGERIAN", label: "NOT A NIGERIAN" },
+  //{ value: "NOT_A_NIGERIQN", label: "NOT A NIGERIAN" },
 ]
 
 const form = reactive({
@@ -112,6 +112,16 @@ async function handleSubmit() {
       student_email: form.student_email.trim() || null,
     })
     submitStatus.value = 'success'
+    setTimeout(() => {
+    // 1. Select your target element
+
+    const element = document.getElementById("submit-success-show");
+
+    // 2. Scroll to it smoothly
+    element.scrollIntoView({ behavior: "smooth", block: "start" });
+    },1500
+    )
+
   } catch (err) {
     submitStatus.value = 'error'
     const data = err?.response?.data
@@ -148,13 +158,13 @@ function resetForm() {
   <section class="max-w-2xl mx-auto px-5 sm:px-8 py-16 sm:py-20">
     <p class="font-mono text-sm text-amber mb-3">&gt;&gt;&gt; register(student)</p>
     <h1 class="font-display text-3xl sm:text-4xl font-bold text-mist mb-3">Reserve a spot</h1>
-    <p class="text-muted mb-10 max-w-lg">
+    <p class="text-muted mb-10 max-w-lg" id="submit-success-show">
       Kindly fill the form below and we'll reach out to the parent/guardian phone number with
       payment details and the class link before the first session. Ensure you provide correct information.
     </p>
 
     <!-- SUCCESS STATE -->
-    <div v-if="submitStatus === 'success'" class="rounded-2xl bg-surface border border-teal/30 p-8 text-center">
+    <div v-if="submitStatus === 'success'" class="rounded-2xl bg-surface border border-teal/30 p-8 text-center" id="submit-successful">
       <div class="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-teal/15 text-teal">
         <svg xmlns="http://www.w3.org/2000/svg" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
           <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
