@@ -2,6 +2,7 @@
 import NavBar from './components/NavBar.vue'
 import FooterBar from './components/FooterBar.vue'
 import WhatsAppFloat from './components/WhatsAppFloat.vue'
+import ShareFloat from './components/ShareFloat.vue'
 </script>
 
 <template>
@@ -16,6 +17,7 @@ import WhatsAppFloat from './components/WhatsAppFloat.vue'
     </main>
     <FooterBar />
     <WhatsAppFloat />
+    <ShareFloat />
   </div>
 </template>
 

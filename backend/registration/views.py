@@ -2,6 +2,7 @@ from rest_framework import generics, permissions
 
 from .models import Registration
 from .serializers import RegistrationSerializer
+from .utils import send_registration_confirmation, notify_admin_of_new_registration
 
 
 class RegistrationCreateView(generics.CreateAPIView):
@@ -13,3 +14,8 @@ class RegistrationCreateView(generics.CreateAPIView):
     queryset = Registration.objects.all()
     serializer_class = RegistrationSerializer
     permission_classes = [permissions.AllowAny]
+
+    def perform_create(self, serializer):
+        registration = serializer.save()
+        send_registration_confirmation(registration)
+        notify_admin_of_new_registration(registration)
