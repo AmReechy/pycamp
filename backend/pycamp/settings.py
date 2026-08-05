@@ -99,6 +99,11 @@ EMAIL_HOST_USER = os.getenv("EMAIL_HOST_USER")
 EMAIL_HOST_PASSWORD = os.getenv("EMAIL_HOST_PASSWORD")
 DEFAULT_FROM_EMAIL = os.getenv("DEFAULT_FROM_EMAIL", "teachmepython26@gmail.com")
 
+#Brevo API Integration
+BREVO_API_KEY = os.getenv("BREVO_API_KEY")
+EMAIL_SENDER_NAME = os.getenv("EMAIL_SENDER_NAME", "TeachMePython")
+EMAIL_SENDER_ADDRESS = os.getenv("EMAIL_SENDER_ADDRESS")
+
 # Internationalization
 LANGUAGE_CODE = "en-us"
 TIME_ZONE = "Africa/Lagos"
