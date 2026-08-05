@@ -41,7 +41,7 @@ def send_registration_confirmation(registration):
     if not registration.student_email:
         return
     _send_via_brevo(
-        subject="You're registered for PyCamp! \U0001F389",
+        subject="You successfully registered for Python Training on TeachMePython! \U0001F389",
         text_content=(
             f"Hi {registration.first_name},\n\n"
             "Thanks for registering on TeachMePython for the summer Python Programming Training!\n"
